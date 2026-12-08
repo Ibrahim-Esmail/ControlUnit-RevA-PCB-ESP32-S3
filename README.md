@@ -38,6 +38,7 @@
 
 ## 📌 Overview
 The Control Unit Board contains the microcontroller (ESP32), which is responsible for controlling the motion of the ROV by sending signals to the Electronic Speed Controller (ESC) and receiving feedback from various sensors, including the IMU, magnetometer, temperature, pressure, and  leakage sensors.
+
 **Project at a glance**
  
 | Item | Details |
