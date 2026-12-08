@@ -103,7 +103,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 
 
 
-## 🛠️ PCB Layout & Design Decisions
+## 🛠️ PCB Layout 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3fd22fc8-e351-4cde-a5e8-86614333a9a0" width="60%"/>
