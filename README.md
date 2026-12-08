@@ -12,7 +12,7 @@
       <br>
    </td>
     <td align="center">
-      <img src="https://github.com/user-attachments/assets/2738ec9b-d521-46c4-8141-7dbd2db83d2b"width="400" >
+      <img src="https://github.com/user-attachments/assets/fe6af947-7586-4fe9-8159-e46ff6e72ec0"width="400" >
       <br>
       <strong>Real Life</strong>
       <br>  
@@ -87,31 +87,34 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 ## 📐 Schematic Design
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0f3658a7-477e-49fd-9f66-e437362fe6d3"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/34128a52-2eef-426c-ab2c-b120680a2b96"width="80%"/>
 </p>
 <p align="center"><b>Figure 1: Schematic Block Digram </b></p>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/48da70f4-0f13-4083-b50d-1f086cacae11"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/9006c63f-0825-4a59-9d49-c219bbe1f219" width="80%"/>
 </p>
 <p align="center"><b>Figure 2: USB to TTL </b></p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/724d76cc-1fd5-40d8-a5e8-9eb262bee608"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/3ad7911e-6941-466d-b11f-c741b3c1b3f9"width="80%"/>
 </p>
 <p align="center"><b>Figure 3: USB OTG </b></p>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/2bbdf044-f8da-419e-9946-455017c832bf"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/6323742e-2d03-441d-9c24-6317f908c58e"width="80%"/>
 </p>
 <p align="center"><b>Figure 4: Power Selection & Regulation </b></p>
 
 
 
 ## 🛠️ PCB Layout & Design Decisions
- 
+
+
+
+
  
 
 
