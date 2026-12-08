@@ -1,4 +1,3 @@
-
 # Control Unit Rev A PCB — ESP32-S3 
  
 **A 4-layer PCB for or controlling the motion of  the Underwater Remotely Operated Vehicle (ROV) by sending  and receiving feedback from various sensors.**
@@ -30,16 +29,9 @@
 3. [Key Features & Specifications](#-key-features--specifications)
 6. [Schematic Design](#-schematic-design)
 7. [PCB Layout](#-pcb-layout)
-8. [Bill of Materials](#-bill-of-materials-bom)
-9. [Manufacturing](#-manufacturing)
-10. [Assembly & Bring-Up](#-assembly--bring-up)
-11. [Testing & Results](#-testing--results)
-12. [Challenges & Lessons Learned](#-challenges--lessons-learned)
-13. [Skills Demonstrated](#-skills-demonstrated)
-14. [Repository Structure](#-repository-structure)
-15. [How to Reproduce](#-how-to-reproduce)
-16. [Future Improvements](#-future-improvements)
-17. [Contact](#-contact)
+8. [3D Model](#-3d-model)
+9. [Challenges & Lessons Learned](#-challenges--lessons-learned)
+
 
 
 
@@ -111,6 +103,18 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 
 
 ## 🛠️ PCB Layout & Design Decisions
+
+
+
+
+## 🧠 Challenges & Lessons Learned
+ 
+| Challenge | What I learned |
+|-----------|----------------|
+| Micro ROS agent wasn't running while using USB OTG | By default, standard ESP32 micro-ROS libraries target the external USB-to-UART bridge chip , which ignores the native USB OTG port. |
+| Couldn't use more than 8 PWM channel  | Next time when using MCU in project I should check that the Connectivity interfaces: suitable for my application as ESP32-S3 support LED PWM controller, up to 8 channels only |
+| Silk screen was too small | That important text should be not less than 0.7mm in text height to be obvious |
+
 
 
 
