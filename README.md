@@ -104,6 +104,28 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 
 ## 🛠️ PCB Layout & Design Decisions
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3fd22fc8-e351-4cde-a5e8-86614333a9a0" width="60%"/>
+</p>
+<p align="center"><b>Figure 5: Top Layer  </b></p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8d5f8383-881d-41fe-8121-2e8902e3d0f4"width="60%"/>
+</p>
+<p align="center"><b>Figure 6: Layer 2 ( GND Plane )  </b></p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/db4b7172-ae78-4469-99f6-f8fae0ee653e"width="60%"/>
+</p>
+<p align="center"><b>Figure 7: Layer 3 ( Power Polygons )  </b></p>
+
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/462db814-176a-4571-8142-d05e316221a2"width="60%"/>
+</p>
+<p align="center"><b>Figure 8: Bottom Layer </b></p>
+
+
 
 
 
