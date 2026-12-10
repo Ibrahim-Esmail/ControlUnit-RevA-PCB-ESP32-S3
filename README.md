@@ -42,7 +42,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
  
 | Item | Details |
 |------|---------|
-| **Project type** | UniversityTechincal Tea |
+| **Project type** | University Robotics Team Project |
 | **Duration** | 3 weeks (Oct 2025)  |
 | **Board size** | 80 mm × 80 mm |
 | **Layers** | 4 (Signal / GND / Power/ Signal) |
