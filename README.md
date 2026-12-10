@@ -22,21 +22,20 @@
 
 
 
-## 📑 Table of Contents
+##  Table of Contents
  
-1. [Overview](#-overview)
-2. [My Role & Contribution](#-my-role--contribution)
-3. [Key Features & Specifications](#-key-features--specifications)
-6. [Schematic Design](#-schematic-design)
-7. [PCB Layout](#-pcb-layout)
-8. [3D Model](#-3d-model)
-9. [Challenges & Lessons Learned](#-challenges--lessons-learned)
+1. [Overview](#overview)
+2. [My Role & Contribution](#my-role--contribution)
+3. [Key Features & Specifications](#key-features--specifications)
+6. [Schematic Design](#schematic-design)
+7. [PCB Layout](#pcb-layout)
+8. [Challenges & Lessons Learned](#-challenges--lessons-learned)
 
 
 
 
 
-## 📌 Overview
+## Overview
 The Control Unit Board contains the microcontroller (ESP32), which is responsible for controlling the motion of the ROV by sending signals to the Electronic Speed Controller (ESC) and receiving feedback from various sensors, including the IMU, magnetometer, temperature, pressure, and  leakage sensors.
 
 **Project at a glance**
@@ -51,7 +50,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 | **Fabrication** | JLCPCB  |
 | **Status** | ✅ Designed · ✅ Assembled · ✅ Tested |
 
-## 👤 My Role & Contribution
+##  My Role & Contribution
 
 - Component Selection
 - Symbol and Footprint Creation
@@ -63,7 +62,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 
 
 
-## ✨ Key Features & Specifications
+## Key Features & Specifications
 
  
 | Parameter | Value |
@@ -77,7 +76,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 | **Protection** | ESD, Fuse, Load Switch, GPIO Buffer |
 
 
-## 📐 Schematic Design
+## Schematic Design
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/34128a52-2eef-426c-ab2c-b120680a2b96"width="80%"/>
@@ -103,7 +102,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 
 
 
-## 🛠️ PCB Layout 
+## PCB Layout 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/3fd22fc8-e351-4cde-a5e8-86614333a9a0" width="60%"/>
@@ -130,7 +129,7 @@ The Control Unit Board contains the microcontroller (ESP32), which is responsibl
 
 
 
-## 🧠 Challenges & Lessons Learned
+## Challenges & Lessons Learned
  
 | Challenge | What I learned |
 |-----------|----------------|
