@@ -1,6 +1,6 @@
 # Control Unit Rev A PCB — ESP32-S3 
  
-**A 4-layer PCB for or controlling the motion of  the Underwater Remotely Operated Vehicle (ROV) by sending  and receiving feedback from various sensors.**
+**A 4-layer PCB for controlling the motion of  the Underwater Remotely Operated Vehicle (ROV) by sending  and receiving feedback from various sensors.**
 
 <table>
   <tr>
